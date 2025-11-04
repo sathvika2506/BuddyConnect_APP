@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BuddyConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="bc-header">
+    <div class="container bc-nav">
+      <div class="bc-brand">
+        <span class="bc-logo">BC</span>
+        <span class="bc-title">BuddyConnect</span>
+      </div>
+      <nav class="bc-links">
+        <button id="theme-toggle" class="btn" title="Toggle theme" aria-label="Toggle theme">🌙</button>
+        <a href="#/" data-link>Home</a>
+        <a href="#/blog" data-link>Blog</a>
+        <a href="#/users" data-link>Users</a>
+        <a href="#/create-post" data-link class="btn btn-accent">New Post</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="app-root">
+    <!-- Content injected by app.js -->
+  </main>
+
+  <footer class="bc-footer">
+    <div class="container">
+      <span>© <span id="year"></span> BuddyConnect</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
